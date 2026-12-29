@@ -1,0 +1,6 @@
+{
+  "name": "DraftView",
+  "description": "Minimalistic Android-ready AutoCAD drawing viewer for DWG and DXF files up to AutoCAD 2026 with smooth touch zoom, pan, and layer control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
